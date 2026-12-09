@@ -3,6 +3,4 @@ Hier DnD Notizen
 ihr dürft eure auch hinzufügen ;)
 Keine oder Nur genringe Spoiler Chance
 
-
-
-This is a important change! 
+ich nutze Obisdian Um meine Notizen zu scheiben ich kannn es Nur empfelhelen
