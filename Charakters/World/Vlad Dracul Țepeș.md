@@ -8,4 +8,4 @@ Vater und Gott aller Vampire.
 
 Eine Gottheit zweiter Liga
 
-Geführt vom [[Drachen der Verwüstung]], seinem Meister, brachte er eine neue, verfluchte Rasse in die Welt.
+Geführt vom [[Drache der Verwüstung]], seinem Meister, brachte er eine neue, verfluchte Rasse in die Welt.
