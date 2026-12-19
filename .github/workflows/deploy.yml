@@ -55,7 +55,7 @@ jobs:
           rm -rf quartz/content
           mkdir -p quartz/content
           cp -r vault/Charakters/ quartz/content/
-          cp -r vault/Events+Time/content/
+          cp -r vault/Events + Time/content/
           cp -r vault/Map/ quartz/content/
           cp -r vault/Misc/ quartz/content/
           cp -r vault/Pictures/ quartz/content/
