@@ -1,4 +1,18 @@
-Der Ritter schlagk Ist die Höschst ehere die ein Normal sterblicher Bekoomen
-eine auszeichnug Für besondere Leistung : Dies ist der nitdigst Adels title l die man bekommen kann
-bekannte Ritter
-Die nächst Höhere Adels Form ist [[Markgraf]]
+---
+tags: [adel, titel]
+---
+
+# Ritter
+
+> [!INFO] Rang
+> **Nächst niedriger:** – · **Nächst höher:** [[Graf]] · Übersicht: [[Aufbau des Adels]]
+
+## Beschreibung
+
+Der Ritterschlag ist die höchste Ehre, die ein Normalsterblicher bekommen kann. Er ist eine Auszeichnung für besondere Leistungen. Ritter ist der niedrigste Adelstitel, den man bekommen kann.
+
+## Bekannte Figuren
+
+| Name | Ort | Königreich | Notizen |
+| :--- | :-- | :--------- | :------ |
+| | | | |
